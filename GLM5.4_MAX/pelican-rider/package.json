@@ -1,0 +1,19 @@
+{
+  "name": "pelican-rider",
+  "private": true,
+  "version": "1.0.0",
+  "description": "鹈鹕骑自行车 —— 纯程序化 2D 动画（Vue 3 + Canvas）",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.0.7"
+  }
+}
